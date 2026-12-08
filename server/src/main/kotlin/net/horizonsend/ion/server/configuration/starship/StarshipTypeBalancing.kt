@@ -1345,9 +1345,9 @@ data class NewStarshipBalancing(
 			warmupTime = 15,
 			jumpStrength = 2.0,
 			wellStrength = 1.0,
-			cruiseSpeedMultiplier = 0.925,
+			cruiseSpeedMultiplier = 0.8,
 			hyperspaceRangeMultiplier = 1.9,
-			shieldPowerMultiplier = 1.325,
+			shieldPowerMultiplier = 1.25,
 			requiredMultiblocks = listOf(
 				RequiredSubsystemInfo(
 					MediumReactorSubsystem::class.java,
