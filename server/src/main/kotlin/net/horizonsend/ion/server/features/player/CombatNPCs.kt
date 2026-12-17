@@ -100,7 +100,7 @@ object CombatNPCs : IonServerComponent(true) {
 					inventoryContents = inventoryCopy
 					despawnTime = if (CombatTimer.isPvpCombatTagged(event.player))
 						CombatTimer.pvpTimerRemainingMillis(event.player).coerceAtLeast(TimeUnit.MINUTES.toMillis(4L)) + System.currentTimeMillis()
-					else TimeUnit.MINUTES.toMillis(4L) + System.currentTimeMillis()
+					else TimeUnit.SECONDS.toMillis(15L) + System.currentTimeMillis()
 					wasInCombat = CombatTimer.isPvpCombatTagged(event.player)
 				}
 			}
@@ -146,7 +146,7 @@ object CombatNPCs : IonServerComponent(true) {
 			event.drops.addAll(drops)
 
 			destroyNPC(npc)
-			SLXP.addPowerAsync(playerId, -5)
+			SLXP.addPowerAsync(playerId, -10)
 			if (killer is Player) SLXP.addPowerAsync(killer.uniqueId, 2)
 
 			Tasks.async {
