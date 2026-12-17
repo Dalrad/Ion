@@ -14,6 +14,7 @@ import net.horizonsend.ion.server.features.multiblock.MultiblockEntities
 import net.horizonsend.ion.server.features.multiblock.PrePackaged
 import net.horizonsend.ion.server.features.multiblock.type.misc.AbstractTractorBeam
 import net.horizonsend.ion.server.features.progression.achievements.AchievementListeners
+import net.horizonsend.ion.server.features.progression.skins.Skins
 import net.horizonsend.ion.server.features.space.encounters.EncounterManager
 import net.horizonsend.ion.server.features.space.signatures.WreckChestListener
 import net.horizonsend.ion.server.features.starship.control.controllers.player.ActivePlayerController
@@ -95,6 +96,7 @@ val listeners: List<Listener> = listOf(
 
 	// Achievement Listeners
 	AchievementListeners(),
+	Skins,
 	WaypointListeners(),
 
 	//Packet Listeners

@@ -43,6 +43,7 @@ abstract class AbstractPlayerCache : ManualCache() {
 
 		var blockedPlayerIDs: Set<SLPlayerId> = setOf(),
 		var blockedDiscordUsers: Set<String> = setOf(),
+		var skins: Set<String> = setOf(),
 	)
 
 	val PLAYER_DATA: MutableMap<UUID, PlayerData> = ConcurrentHashMap()
@@ -154,6 +155,14 @@ abstract class AbstractPlayerCache : ManualCache() {
 				}
 			}
 
+			change[SLPlayer::skins]?.let {
+				synced {
+					val data = PLAYER_DATA[id.uuid] ?: return@synced
+
+					data.skins = it.mappedSet { it.string() }
+				}
+			}
+
 			change[SLPlayer::lastDeathTimestamp]?.let {
 				synced {
 					val data = PLAYER_DATA[id.uuid] ?: return@synced
@@ -218,6 +227,7 @@ abstract class AbstractPlayerCache : ManualCache() {
 			bounty = data.bounty,
 			blockedPlayerIDs = data.blockedPlayerIDs,
 			blockedDiscordUsers = data.blockedDiscordUsers,
+			skins = data.skins,
 			lastDeathTimestamp = data.lastDeathTimestamp
 		)
 	}

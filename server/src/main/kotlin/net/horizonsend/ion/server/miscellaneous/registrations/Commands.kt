@@ -99,6 +99,7 @@ import net.horizonsend.ion.server.features.gui.custom.settings.commands.Settings
 import net.horizonsend.ion.server.features.multiblock.ModelCreator
 import net.horizonsend.ion.server.features.player.NewPlayerProtection
 import net.horizonsend.ion.server.features.progression.achievements.AchievementsCommand
+import net.horizonsend.ion.server.features.progression.skins.SkinCommand
 import net.horizonsend.ion.server.features.sidebar.command.BookmarkCommand
 import net.horizonsend.ion.server.features.sidebar.command.SidebarCommand
 import net.horizonsend.ion.server.features.starship.fleet.FleetCommand
@@ -191,6 +192,7 @@ val commands: List<SLCommand> = listOf(
 	DisplayShieldsCommand,
 
 	AchievementsCommand,
+	SkinCommand,
 	BlockStatsCommand,
 	SidebarCommand,
 	BookmarkCommand,

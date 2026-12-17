@@ -50,6 +50,7 @@ object NamespacedKeys {
 
 	val AMMO = key("Ammo")
 	val CUSTOM_ITEM = key("CustomItem")
+	val SKIN = key("skin")
 	val EDEN_FIX = key("EdenFix")
 	val BIOME_FIX = key("BiomeFix")
 

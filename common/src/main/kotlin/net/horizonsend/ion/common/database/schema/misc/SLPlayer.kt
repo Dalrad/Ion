@@ -72,6 +72,7 @@ data class SLPlayer(
 	var lastDeathTimestamp: Long? = null,
 
 	var achievements: Set<String> = setOf(),
+	var skins: Set<String> = setOf(),
 	var bounty: Double = 0.0,
 
 	var contactsDistance: Int = 2500,

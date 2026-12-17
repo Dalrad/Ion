@@ -110,6 +110,9 @@ data class PlayerSettings(
 	var hudIconStarships: Boolean = true,
 	var hudIconSize: Int = 5,
 	var miningLasersTrackCursor: Boolean = false,
+
+	var skinProfile: Int = 0,
+	var skinProfiles: List<Map<String, String>> = listOf(mapOf(), mapOf(), mapOf()),
 ) : DbObject {
 	companion object : DbObjectCompanion<PlayerSettings, StringId<PlayerSettings>>(PlayerSettings::class, setup = {}) {
 		const val MAX_CONTACTS_DISTANCE = 2500
